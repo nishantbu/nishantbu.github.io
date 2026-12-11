@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nishant Upadhyay | Business Intelligence & Revenue Analyst</title>
+<meta name="description" content="Business Intelligence and Revenue Analyst. Pricing, forecasting and marketing analytics for live entertainment and sports.">
+<meta property="og:title" content="Nishant Upadhyay | Business Intelligence & Revenue Analyst">
+<meta property="og:description" content="Pricing, forecasting and marketing analytics for live entertainment and sports.">
+<meta property="og:image" content="nishant.webp">
+<meta name="color-scheme" content="dark">
+<!--
+Direction (unslop)
+Product: portfolio of a BI and revenue analyst who prices and forecasts live events, for hiring managers.
+Character: exact, unhurried, a little warm.
+World: the box office after the show. Settlement sheets, pacing reports, house lights.
+Moments: the hero before/after chart drawing itself next to the portrait; $5M counting up.
+Signature: an amber highlighter stroke on one phrase or figure per section.
+Palette: pine + paper mains, amber accent. Motion: anime.js 4, one ease, off under reduced motion.
+-->
+<script>
+  // Hide animated content only when motion is allowed; show everything if anime.js never loads.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('anim');
+    setTimeout(() => { if (!window.animeReady) document.documentElement.classList.remove('anim'); }, 2500);
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- ponytail: Google Fonts + jsDelivr; self-host both if Lighthouse flags them -->
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="nishant.webp">
+<style>
+:root{
+  /* user palette: charcoal ground, slate secondary, burnt-orange accent */
+  --bg:#000000; --pine:#36454f; --amber:#cc5500; --accent-ink:#f0893a; --paper:#eceae6;
+  --surface:#3b3b3b; --ink:var(--paper); --muted:#b5b2ac; --faint:#8e8b86;
+  --line:rgba(236,234,230,.1); --axis:rgba(236,234,230,.18); --before:#8a949a;
+  --r:4px; --max:1200px; --ease:cubic-bezier(.22,1,.36,1);
+  --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.hl{background:linear-gradient(var(--amber),var(--amber)) 0 94%/var(--hl,100%) .09em no-repeat}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:32px;height:64px}
+.mark{display:flex;align-items:center;gap:12px;font-weight:600;text-decoration:none}
+.mark b{display:grid;place-items:center;width:28px;height:28px;border-radius:var(--r);background:var(--pine);color:var(--accent-ink);font:500 12px var(--mono)}
+nav ul{display:flex;gap:28px;list-style:none;margin:0 0 0 auto;padding:0;font-size:15px}
+nav ul a{color:var(--muted);text-decoration:none;transition:color .15s var(--ease)}
+nav ul a:hover{color:var(--ink)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;height:48px;padding:0 20px;border-radius:var(--r);
+  font:500 15px var(--sans);text-decoration:none;white-space:nowrap;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);transition:border-color .15s var(--ease),background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:hover{border-color:var(--muted)}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:#b84c00;border-color:#b84c00;color:#fff;font-weight:600}
+.btn.primary:hover{background:#a34300;border-color:#a34300}
+nav .btn{height:36px;padding:0 16px;font-size:14px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center;padding:80px 0 120px}
+.status{display:flex;align-items:center;gap:8px;font:400 13px var(--mono);color:var(--muted);margin-bottom:24px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--amber)}
+h1{font-size:clamp(40px,4.6vw,64px);line-height:1.04;letter-spacing:-.04em;font-weight:600;margin:0 0 24px}
+.lede{font-size:18px;color:var(--muted);max-width:32ch;margin:0 0 40px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+.visual{display:grid;grid-template-columns:5fr 7fr;border-radius:8px;overflow:hidden;background:var(--pine);
+  --surface:var(--pine);--muted:#c2c8cb;--faint:#9aa4aa;--line:rgba(236,234,230,.12);--axis:rgba(236,234,230,.22);--before:#8f9ba2}
+.portrait{margin:0;min-height:440px;background:#2e2e2e;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.panel{margin:0;padding:28px 28px 20px;display:flex;flex-direction:column}
+.panel-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:16px}
+.panel-head h2{font-size:15px;font-weight:500;margin:0}
+.legend{display:flex;gap:12px;font:400 12px var(--mono);color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--before)}
+.legend span+span::before{background:var(--amber)}
+.db{display:grid;gap:18px;margin:0}
+.db-row{display:grid;gap:2px}
+.db-row dt{font-size:13px;line-height:1.3;color:var(--muted)}
+.db-row dd{margin:0;position:relative;height:36px;border-bottom:1px dashed var(--axis)}
+.db-line{position:absolute;bottom:-1px;height:3px;border-radius:2px;background:var(--amber);
+  left:min(var(--a),var(--b));width:calc(max(var(--a),var(--b)) - min(var(--a),var(--b)));transform-origin:var(--o,left)}
+.db-dot{position:absolute;bottom:-6px;left:var(--a);width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--before);border:2px solid var(--surface)}
+.db-dot.b{left:var(--b);background:var(--amber)}
+.db-lab{position:absolute;bottom:10px;left:var(--a);transform:translateX(-50%);font:400 12px var(--mono);color:var(--muted);white-space:nowrap}
+.db-lab.b{left:var(--b);color:var(--accent-ink);font-weight:500}
+.panel-foot{margin:auto 0 0;padding-top:12px;border-top:1px solid var(--line);font:400 11px var(--mono);color:var(--faint)}
+
+/* sections */
+section{padding:0 0 128px}
+h2.sec{font-size:clamp(28px,3vw,40px);letter-spacing:-.03em;line-height:1.1;font-weight:600;margin:0 0 40px}
+.sub{color:var(--muted);max-width:60ch;margin:-28px 0 40px}
+
+/* results */
+.results{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:8px;min-height:208px}
+.stat .fig{font:500 clamp(40px,4vw,56px)/1 var(--mono);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.stat p{margin:0;color:var(--muted);font-size:15px;max-width:40ch}
+.stat .k{font:400 12px var(--mono);color:var(--faint);margin-top:auto}
+.stat.lead{grid-column:span 3;background:var(--pine);border-color:var(--pine);color:var(--paper)}
+.stat.lead .fig{color:var(--accent-ink)}
+.stat.lead p,.stat.lead .k{color:#c2c8cb}
+.stat.wide{grid-column:span 3}
+.stat.third{grid-column:span 2}
+
+/* pipeline */
+.pipe{position:relative;display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.pipe-line{position:absolute;left:0;right:0;top:-1px;height:3px;background:var(--amber);transform-origin:left;border-radius:2px}
+.stage{padding:24px;border-left:1px solid var(--line)}
+.stage:first-child{border-left:0}
+.stage h3{font-size:17px;font-weight:500;margin:0 0 12px}
+.stage p{margin:0;font:400 13px/1.8 var(--mono);color:var(--muted)}
+
+/* experience */
+.role{display:grid;grid-template-columns:4fr 8fr;gap:48px;padding:40px 0;border-top:1px solid var(--line)}
+.role:last-of-type{border-bottom:1px solid var(--line)}
+.role-head{position:sticky;top:96px;align-self:start}
+.role-head h3{font-size:20px;font-weight:600;letter-spacing:-.02em;margin:0 0 4px}
+.role-head p{margin:0;color:var(--muted)}
+.role-head .mono{display:block;font-size:13px;color:var(--faint);margin-top:12px}
+.role ul{margin:0;padding:0;list-style:none;display:grid;gap:16px}
+.role li{padding-left:24px;position:relative}
+.role li::before{content:"";position:absolute;left:0;top:.75em;width:12px;height:1px;background:var(--muted)}
+.role li b{font-weight:600}
+
+/* projects */
+.work{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.work article{padding:28px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:112px 1fr;gap:20px}
+.work .tag{font:400 12px var(--mono);color:var(--faint);padding-top:4px}
+.work h3{font-size:17px;font-weight:500;margin:0 0 4px}
+.work p{margin:0;color:var(--muted);font-size:15px}
+.work a{color:var(--ink);text-decoration-color:var(--amber);text-decoration-thickness:2px;text-underline-offset:4px}
+
+/* toolkit + education */
+.split{display:grid;grid-template-columns:7fr 5fr;gap:64px}
+.skills{display:grid;gap:28px}
+.skills h3{font-size:15px;font-weight:500;margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;padding:4px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.edu{list-style:none;margin:0;padding:0;display:grid;gap:24px}
+.edu b{display:block;font-weight:500}
+.edu span{color:var(--muted);font-size:15px}
+
+/* close */
+.close{padding:104px 0 128px;border-top:1px solid var(--line)}
+.close h2{font-size:clamp(40px,6vw,80px);line-height:1;letter-spacing:-.05em;font-weight:600;margin:0 0 28px;max-width:16ch}
+.close h2 a{text-decoration:none}
+.close p{color:var(--muted);margin:0 0 32px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--faint);font:400 12px var(--mono)}
+
+/* initial states for anime.js (only while .anim is on) */
+.anim h1,.anim .status,.anim .lede,.anim .cta,.anim .portrait,.anim .panel,.anim .reveal{opacity:0}
+
+/* reading progress, native scroll timeline */
+.progress{display:none}
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:scroll()){
+    .progress{display:block;position:fixed;inset:0 0 auto;height:2px;z-index:11;background:var(--amber);transform-origin:left;
+      animation:grow linear both;animation-timeline:scroll(root)}
+  }
+}
+@keyframes grow{from{transform:scaleX(0)}}
+
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr;gap:48px;padding:48px 0 96px}
+  .pipe{grid-template-columns:1fr}
+  .stage{border-left:0;border-top:1px solid var(--line)}
+  .stage:first-child{border-top:0}
+  .results{grid-template-columns:1fr 1fr}
+  .stat.lead,.stat.wide{grid-column:span 2}.stat.third{grid-column:span 1}
+  .split,.work{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  nav ul{display:none}
+  nav .btn{margin-left:auto}
+  .visual{grid-template-columns:1fr}
+  .portrait{min-height:0;aspect-ratio:4/3}
+  .panel{padding:24px 20px 16px}
+  .results{grid-template-columns:1fr}
+  .stat.lead,.stat.wide,.stat.third{grid-column:span 1}
+  .role{grid-template-columns:1fr;gap:16px}
+  .role-head{position:static}
+  .work article{grid-template-columns:1fr;gap:4px}
+  section{padding-bottom:96px}
+}
+@media print{nav,.cta,.progress{display:none}.anim *{opacity:1!important}}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top"><b>NU</b>Nishant Upadhyay</a>
+    <ul>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#stack">How I work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#work">Projects</a></li>
+    </ul>
+    <a class="btn" href="Nishant_Upadhyay_Resume.pdf">Resume</a>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+
+<div class="hero">
+  <div>
+    <div class="status"><i aria-hidden="true"></i>Open to BI, pricing and revenue analyst roles</div>
+    <h1>Data analyst for <span class="hl">live events</span> and sports</h1>
+    <p class="lede">I build the pricing models, warehouses and dashboards that tell teams what to charge and where to spend.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:nishantbu@hotmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/nishant-b-upadhyay/" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+
+  <div class="visual">
+    <figure class="portrait"><img src="nishant.webp" alt="Nishant Upadhyay" width="840" height="1008"></figure>
+    <figure class="panel" aria-labelledby="ba-h" style="margin:0">
+      <div class="panel-head">
+        <h2 id="ba-h">Before and after my work</h2>
+        <div class="legend" aria-hidden="true"><span>Before</span><span>After</span></div>
+      </div>
+      <dl class="db">
+        <div class="db-row" style="--a:93%;--b:38%;--o:right">
+          <dt>21-day forecast error</dt>
+          <dd><span class="db-line"></span><span class="db-dot"></span><span class="db-dot b"></span>
+            <span class="db-lab mono">23.2%</span><span class="db-lab b mono" data-from="23.2" data-to="9.5" data-dec="1" data-suf="%">9.5%</span></dd>
+        </div>
+        <div class="db-row" style="--a:39%;--b:55%">
+          <dt>Shows within &plusmn;15%</dt>
+          <dd><span class="db-line"></span><span class="db-dot"></span><span class="db-dot b"></span>
+            <span class="db-lab mono">39%</span><span class="db-lab b mono" data-from="39" data-to="55" data-dec="0" data-suf="%">55%</span></dd>
+        </div>
+        <div class="db-row" style="--a:58%;--b:90%">
+          <dt>Meta ROAS</dt>
+          <dd><span class="db-line"></span><span class="db-dot"></span><span class="db-dot b"></span>
+            <span class="db-lab mono">9.1x</span><span class="db-lab b mono" data-from="9.1" data-to="10.2" data-dec="1" data-suf="x">10.2x</span></dd>
+        </div>
+        <div class="db-row" style="--a:92%;--b:8%;--o:right">
+          <dt>Dashboard load</dt>
+          <dd><span class="db-line"></span><span class="db-dot"></span><span class="db-dot b"></span>
+            <span class="db-lab mono">2 min</span><span class="db-lab b mono" data-from="120" data-to="0.2" data-dec="1" data-suf="s">0.2s</span></dd>
+        </div>
+      </dl>
+      <figcaption class="panel-foot">Each row on its own scale</figcaption>
+    </figure>
+  </div>
+</div>
+
+<section id="results" aria-labelledby="res-h">
+  <h2 class="sec reveal" id="res-h">Results</h2>
+  <div class="results">
+    <div class="stat lead reveal">
+      <span class="fig" data-count="5" data-pre="$" data-suf="M">$5M</span>
+      <p>Added revenue from demand-forecasting and pricing-scenario models that moved management off fixed price tiers</p>
+      <span class="k">Regression, random forest, XGBoost at 90% accuracy</span>
+    </div>
+    <div class="stat wide reveal">
+      <span class="fig" data-count="90" data-suf=" days">90 days</span>
+      <p>To ship the company reporting tool, against a 6-month estimate</p>
+      <span class="k">Requirements to rollout and staff training</span>
+    </div>
+    <div class="stat third reveal">
+      <span class="fig" data-count="2" data-pre="$" data-suf="M">$2M</span>
+      <p>Sponsorship revenue supported with Census-matched buyer profiles for pitch decks</p>
+      <span class="k">98% match rate</span>
+    </div>
+    <div class="stat third reveal">
+      <span class="fig" data-count="24">24</span>
+      <p>Production dashboards for sales, pacing, inventory and revenue, saving 4+ hours of reporting a week</p>
+      <span class="k">R Shiny on PostgreSQL</span>
+    </div>
+    <div class="stat third reveal">
+      <span class="fig" data-count="100" data-pre="+$" data-suf="K">+$100K</span>
+      <p>Season-ticket sales at Yale Athletics from CRM reports and KPI dashboards</p>
+      <span class="k">CRM adoption +30%, conversion +20%</span>
+    </div>
+  </div>
+</section>
+
+<section id="stack" aria-labelledby="stack-h">
+  <h2 class="sec reveal" id="stack-h">I build the <span class="hl">whole pipeline</span></h2>
+  <p class="sub reveal">From raw ticketing feeds to the number a manager prices on</p>
+  <div class="pipe reveal">
+    <span class="pipe-line" aria-hidden="true"></span>
+    <div class="stage"><h3>Ingest</h3><p>Ticketing APIs<br>Resale<br>GA4 and paid media<br>U.S. Census</p></div>
+    <div class="stage"><h3>Sync daily</h3><p>GitHub Actions<br>Edge Functions<br>Apps Script</p></div>
+    <div class="stage"><h3>Warehouse</h3><p>PostgreSQL<br>Star schema<br>Bronze and silver layers</p></div>
+    <div class="stage"><h3>Forecast</h3><p>R and Python<br>XGBoost<br>Backtests</p></div>
+    <div class="stage"><h3>Decide</h3><p>Shiny<br>Power BI and Tableau<br>Plain-language memos</p></div>
+  </div>
+</section>
+
+<section id="experience" aria-labelledby="exp-h">
+  <h2 class="sec reveal" id="exp-h">Experience</h2>
+
+  <div class="role reveal">
+    <div class="role-head">
+      <h3>Business and Revenue Analyst</h3>
+      <p>Peachtree Entertainment, Nashville</p>
+      <span class="mono">Feb 2025 - Nov 2026</span>
+    </div>
+    <ul>
+      <li>Led the company reporting tool from requirements to rollout: <b>24</b> dashboards on a PostgreSQL warehouse, <b>20+</b> staff trained</li>
+      <li>Built pricing and demand models that moved management to data-driven price changes, adding <b>$5M</b> in revenue</li>
+      <li>Cut 21-day ticket forecast error from <b>23.2%</b> to <b>9.5%</b> by backtesting the live model and shipping a simple bias correction instead of a heavier model</li>
+      <li>Cross-channel ROAS analysis across Meta, Google, TikTok and Spotify drove a <b>64%</b> Meta budget increase while ROAS rose to <b>10.2x</b></li>
+      <li>Built show-level P&amp;L and settlement reporting, and reporting rules that kept unsettled sales out of quoted revenue</li>
+      <li>Automated daily feeds from five ticketing, resale and booking systems and cut dashboard load from 2 minutes to <b>0.2s</b></li>
+    </ul>
+  </div>
+
+  <div class="role reveal">
+    <div class="role-head">
+      <h3>Business and Marketing Analyst</h3>
+      <p>Yale Athletic Department, New Haven</p>
+      <span class="mono">Jun 2023 - Dec 2023</span>
+    </div>
+    <ul>
+      <li>CRM reports and KPI dashboards tracking sales to target, contributing <b>$100K</b> in season-ticket sales</li>
+      <li>Automated CRM data audits in R and trained staff: adoption up <b>30%</b>, lead conversion up <b>20%</b></li>
+      <li>ETL and brand-exposure reporting for <b>30+</b> sponsor accounts</li>
+    </ul>
+  </div>
+
+  <div class="role reveal">
+    <div class="role-head">
+      <h3>Analyst, Men's Basketball and Admissions</h3>
+      <p>University of New Haven</p>
+      <span class="mono">Oct 2022 - Oct 2023</span>
+    </div>
+    <ul>
+      <li>Power BI and Tableau dashboards on game stats and marketing KPIs through the team's NCAA Division II Final Four run</li>
+      <li>Slate CRM dashboards tracking the application pipeline for admissions leadership</li>
+    </ul>
+  </div>
+</section>
+
+<section id="work" aria-labelledby="work-h">
+  <h2 class="sec reveal" id="work-h">Projects</h2>
+  <div class="work">
+    <article class="reveal"><span class="tag">Pricing</span><div><h3>From fixed tiers to data-driven pricing</h3><p>Traced a 30% sales decline to a single price tier and built an 8-tier pricing framework.</p></div></article>
+    <article class="reveal"><span class="tag">Forecasting</span><div><h3>Backtesting the ticket-pace forecast</h3><p>Found the live forecast ran about 20% low and fixed it with a bias correction and a capacity cap.</p></div></article>
+    <article class="reveal"><span class="tag">Side project</span><div><h3>Fantasy sports player analytics app</h3><p>Serverless pipeline on GitHub Actions, Supabase and Cloudflare that ingests and analyzes player data.</p></div></article>
+    <article class="reveal"><span class="tag">Sponsorship</span><div><h3>Buyer profiles for sponsor pitches</h3><p>Ticket buyers matched to Census data and indexed against state benchmarks for festival and rodeo sponsors.</p></div></article>
+    <article class="reveal"><span class="tag">Football</span><div><h3>UEFA Champions League deep dive</h3><p>What drives results across the competition. <a href="https://nishantbu.wixsite.com/nishantupadhyay/portfolio-collections/my-portfolio/ucl-deep-dive" rel="noopener">View project</a></p></div></article>
+    <article class="reveal"><span class="tag">NFL</span><div><h3>NFL EPA through Week 6</h3><p>Expected points added by team, offense and defense. <a href="https://nishantbu.wixsite.com/nishantupadhyay/portfolio-collections/my-portfolio/my-work-so-far" rel="noopener">View project</a></p></div></article>
+  </div>
+</section>
+
+<section aria-labelledby="skills-h">
+  <div class="split">
+    <div class="reveal">
+      <h2 class="sec" id="skills-h">Toolkit</h2>
+      <div class="skills">
+        <div><h3>Analytics</h3><div class="chips"><span>Pricing analysis</span><span>Revenue forecasting</span><span>Machine learning</span><span>ROAS and channel mix</span><span>Segmentation</span><span>Sponsorship analytics</span></div></div>
+        <div><h3>Finance</h3><div class="chips"><span>P&amp;L</span><span>Break-even</span><span>Settlement reconciliation</span><span>Budget vs. actual</span><span>Scenario analysis</span></div></div>
+        <div><h3>Data and tools</h3><div class="chips"><span>SQL</span><span>PostgreSQL</span><span>R and Shiny</span><span>Python</span><span>Power BI</span><span>Tableau</span><span>Supabase</span><span>GitHub Actions</span><span>Excel</span></div></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <h2 class="sec">Education</h2>
+      <ul class="edu">
+        <li><b>M.S. Sports Management, Business Analytics</b><span>University of New Haven, 2023</span></li>
+        <li><b>Post-Graduate Diploma, Sports Management</b><span>International Institute of Sports Management, 2018</span></li>
+        <li><b>B.A. Philosophy</b><span>University of Mumbai, 2013</span></li>
+        <li><b>4th place, national sports analytics competition</b><span>Environmental impact of sports venues</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="close reveal" id="contact">
+  <h2>Hiring an analyst? <a class="hl" href="mailto:nishantbu@hotmail.com">Email me</a></h2>
+  <p>Nashville, open to relocation. Authorized to work in the U.S., no sponsorship needed.</p>
+  <div class="cta">
+    <a class="btn" href="https://www.linkedin.com/in/nishant-b-upadhyay/" rel="noopener">LinkedIn</a>
+    <a class="btn" href="Nishant_Upadhyay_Resume.pdf">Resume</a>
+  </div>
+</div>
+
+</main>
+<footer><div class="wrap">Nishant Upadhyay, 2026</div></footer>
+
+<script type="module">
+import { animate, createTimeline, stagger, splitText } from 'https://cdn.jsdelivr.net/npm/animejs@4.5.0/+esm';
+window.animeReady = true;
+const html = document.documentElement;
+
+if (html.classList.contains('anim')) {
+  const ease = 'outQuint';
+
+  // number tween: writes into el using its data-* format
+  const tween = (el, from, to, dur, delay = 0) => {
+    const dec = +(el.dataset.dec || 0), pre = el.dataset.pre || '', suf = el.dataset.suf || '';
+    const o = { v: from };
+    animate(o, { v: to, duration: dur, delay, ease: 'outExpo',
+      onUpdate: () => { el.textContent = pre + o.v.toFixed(dec) + suf; } });
+  };
+
+  // hero: words rise, highlighter draws, portrait unveils, chart plays its "after"
+  const { words } = splitText('h1', { words: true });
+  const tl = createTimeline({ defaults: { ease } });
+  tl.set('h1', { opacity: 1 })
+    .add(words, { opacity: [0, 1], y: ['0.4em', 0], duration: 700, delay: stagger(60) })
+    .add('h1 .hl', { '--hl': ['0%', '100%'], duration: 600 }, '-=300')
+    .add(['.status', '.lede', '.cta'], { opacity: [0, 1], y: [12, 0], duration: 500, delay: stagger(60) }, 150)
+    .add('.portrait', { opacity: [0, 1], clipPath: ['inset(100% 0% 0% 0%)', 'inset(0% 0% 0% 0%)'], duration: 1100 }, 100)
+    .add('.portrait img', { scale: [1.12, 1], duration: 1600 }, 100)
+    .add('.panel', { opacity: [0, 1], y: [24, 0], duration: 700 }, 600)
+    .add('.db-line', { scaleX: [0, 1], duration: 900, delay: stagger(120) }, 900)
+    .add('.db-dot.b', {
+      translateX: { from: el => { const r = el.closest('.db-row').style;
+        return (parseFloat(r.getPropertyValue('--a')) - parseFloat(r.getPropertyValue('--b'))) / 100 * el.parentElement.clientWidth; }, to: 0 },
+      duration: 900, delay: stagger(120) }, 900)
+    .add('.db-lab.b', { opacity: [0, 1], duration: 300, delay: stagger(120) }, 900)
+    .call(() => document.querySelectorAll('.db-lab.b').forEach((el, i) => tween(el, +el.dataset.from, +el.dataset.to, 900, i * 120)), 900);
+
+  // scroll: each block rises once as it enters; its contents get their own beat
+  const enter = el => {
+    animate(el, { opacity: [0, 1], y: [12, 0], duration: 500, ease });
+    el.querySelectorAll('[data-count]').forEach(f => tween(f, 0, +f.dataset.count, 1400, 150));
+    if (el.matches('.pipe')) {
+      animate('.pipe-line', { scaleX: [0, 1], duration: 1400, ease: 'inOutQuad', delay: 200 });
+      animate('.stage', { opacity: [0.25, 1], y: [8, 0], duration: 500, delay: stagger(260, { start: 250 }), ease });
+    }
+    if (el.matches('.role')) animate(el.querySelectorAll('li'), { opacity: [0, 1], x: [-8, 0], duration: 500, delay: stagger(60, { start: 150 }), ease });
+    if (el.querySelector('.hl')) animate(el.querySelector('.hl'), { '--hl': ['0%', '100%'], duration: 700, delay: 250, ease });
+    if (el.matches('.split > *')) animate(el.querySelectorAll('.chips span'), { opacity: [0, 1], duration: 300, delay: stagger(20, { start: 150 }) });
+  };
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { io.unobserve(e.target); enter(e.target); }
+  }), { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
