@@ -46,8 +46,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-w
 a{color:inherit}
 img{display:block;max-width:100%}
 :focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:2px}
-/* side gutter = half of the old (1200px column + 32px) gutter at every width */
-.wrap{margin:0 auto;padding:0 max(16px, calc((100% - var(--max)) / 4 + 16px))}
+/* full-bleed: content runs edge to edge, 24px gutter keeps text off the screen edge */
+.wrap{padding:0 24px}
 .mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
 .hl{background:linear-gradient(var(--amber),var(--amber)) 0 94%/var(--hl,100%) .09em no-repeat}
 
